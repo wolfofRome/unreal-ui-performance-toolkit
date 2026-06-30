@@ -1,0 +1,24 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "UI Performance Toolkit",
+	"Description": "A collection of runtime UI/HUD performance patterns for hardware-constrained platforms (console / handheld). Demonstrates tick-to-timer migration, hot/cold path splitting, state-adaptive throttling, distance-based culling, thread-safe state dispatch and profiling CVars.",
+	"Category": "Performance",
+	"CreatedBy": "Vladyslav Guba",
+	"CreatedByURL": "https://github.com/vladguba",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"EngineVersion": "5.7.0",
+	"CanContainContent": false,
+	"IsBetaVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "UIPerformanceToolkit",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	]
+}
